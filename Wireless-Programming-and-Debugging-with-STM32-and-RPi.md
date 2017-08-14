@@ -141,7 +141,7 @@ The last test is to establish telnet connection from local computer and Raspberr
 
 To use OpenOCD remotely you need to install the *GNU ARM C/C++ OpenOCD Debugging* plugin. [Here](https://gnu-mcu-eclipse.github.io/debug/install/) you'll find a great tutorial how to do it.
 
-## Set Rut Configurations
+## Set Run Configurations
 To use wireless programming and debugging in an existing project you have change Run Configurations.
 + Open your project in eclipse and select **Run** -> **Run Configurations...**
 + In the new window right-click on the **GDB OpenOCD Debugging** and choose **New**
